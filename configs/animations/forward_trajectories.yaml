@@ -1,0 +1,8 @@
+# Animación 3: trayectorias forward acumuladas.
+sde:
+  name: vp
+sampling:
+  steps: 400
+viz:
+  n_frames: 150
+  n_trails: 70

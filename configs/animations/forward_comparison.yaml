@@ -1,0 +1,4 @@
+# Animación 1: comparación forward VP / VE / sub-VP.
+viz:
+  n_frames: 150
+  n_particles: 2000

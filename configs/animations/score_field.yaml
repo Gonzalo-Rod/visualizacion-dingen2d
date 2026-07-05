@@ -1,0 +1,8 @@
+# Animación 4: campo de score aprendido + partículas.
+model:
+  name: eps_pred
+sde:
+  name: vp
+viz:
+  n_frames: 150
+  grid_size: 24

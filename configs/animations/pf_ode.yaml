@@ -1,0 +1,11 @@
+# Animación 6: Probability Flow ODE (mismas semillas y t-grid que reverse_sde).
+model:
+  name: eps_pred
+sde:
+  name: vp
+sampling:
+  sampler: pf_ode
+  integrator: heun
+  steps: 500
+viz:
+  n_frames: 150

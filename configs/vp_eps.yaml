@@ -1,0 +1,11 @@
+# Diffusion VP con eps-prediction (baseline).
+data:
+  distribution: two_moons
+sde:
+  name: vp
+model:
+  name: eps_pred
+sampling:
+  sampler: pf_ode
+  integrator: heun
+  steps: 300

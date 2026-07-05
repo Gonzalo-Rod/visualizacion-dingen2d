@@ -1,0 +1,9 @@
+# Flow Matching con interpolación lineal (OT condicional).
+data:
+  distribution: two_moons
+model:
+  name: flow_matching
+sampling:
+  sampler: flow_ode
+  integrator: euler
+  steps: 100

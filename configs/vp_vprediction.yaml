@@ -1,0 +1,11 @@
+# Diffusion VP con v-prediction.
+data:
+  distribution: two_moons
+sde:
+  name: vp
+model:
+  name: v_pred
+sampling:
+  sampler: pf_ode
+  integrator: heun
+  steps: 300

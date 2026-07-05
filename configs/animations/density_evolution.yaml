@@ -1,0 +1,5 @@
+# Animación 2: evolución de la densidad (dos distribuciones).
+sde:
+  name: vp
+viz:
+  n_frames: 150

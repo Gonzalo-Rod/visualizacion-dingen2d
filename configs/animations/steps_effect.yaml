@@ -1,0 +1,8 @@
+# Animación 8: efecto del número de pasos N ∈ {10, 25, 50, 100, 250}.
+model:
+  name: eps_pred
+sde:
+  name: vp
+viz:
+  n_frames: 120
+  n_particles: 2000

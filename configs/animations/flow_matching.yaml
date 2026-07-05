@@ -1,0 +1,7 @@
+# Animación 7: Flow Matching (partículas + trayectorias + campo de velocidades).
+sampling:
+  sampler: flow_ode
+  integrator: euler
+  steps: 300
+viz:
+  n_frames: 150

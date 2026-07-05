@@ -1,0 +1,44 @@
+seed: 42
+device: auto
+ckpt_dir: checkpoints
+data:
+  distribution: two_moons
+sde:
+  name: vp
+  beta_min: 0.1
+  beta_max: 20.0
+  sigma_min: 0.01
+  sigma_max: 5.0
+  T: 1.0
+  eps_t: 0.001
+model:
+  name: eps_pred
+  hidden_dim: 256
+  n_layers: 4
+  time_embed_dim: 64
+training:
+  batch_size: 2048
+  n_iters: 6000
+  lr: 0.001
+  ema_decay: 0.999
+  ckpt_every: 1000
+  log_every: 200
+sampling:
+  sampler: reverse_sde
+  integrator: euler_maruyama
+  steps: 500
+  n_samples: 2000
+viz:
+  xlim:
+  - -4.0
+  - 4.0
+  ylim:
+  - -4.0
+  - 4.0
+  fps: 30
+  n_frames: 120
+  dpi: 110
+  out_dir: outputs/animations
+  n_particles: 2000
+  n_trails: 60
+  grid_size: 22

@@ -1,0 +1,11 @@
+# Animación 5: reverse-time SDE (ruido -> objetivo).
+model:
+  name: eps_pred
+sde:
+  name: vp
+sampling:
+  sampler: reverse_sde
+  integrator: euler_maruyama
+  steps: 500
+viz:
+  n_frames: 150
